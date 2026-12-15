@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portail — Cours C Fondamentaux</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .card-link { transition: transform 0.2s, box-shadow 0.2s; }
+        .card-link:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen">
+
+    <header class="bg-blue-700 text-white">
+        <div class="max-w-6xl mx-auto px-6 py-12">
+            <p class="text-blue-200 text-sm font-semibold uppercase tracking-wider">Cours de programmation C</p>
+            <h1 class="text-4xl font-bold mt-2">C Fondamentaux (Débutant)</h1>
+            <p class="mt-3 text-blue-100">Apprenez le langage C depuis zéro : variables, boucles, tableaux, fonctions, pointeurs, structures, fichiers, mémoire dynamique. Chaque atelier = un cours détaillé, un exercice guidé, un exercice libre, un quiz. Fil rouge : bibliothèque numérique.</p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        <h2 class="text-2xl font-bold text-slate-800 mb-8">Choisissez votre atelier</h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Phase 1 : Fondamentaux -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-6">🟦 Phase 1 — Fondamentaux C</div>
+
+            <a href="atelier-00-installation-premier-programme/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">00</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Installation et premier programme</h3>
+                <p class="text-sm text-slate-600 mb-4">GCC, Hello World, variables, compilation gcc</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">C pur</span>
+                </div>
+            </a>
+
+            <a href="atelier-01-variables-types-operateurs/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">01</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Variables, types et opérateurs</h3>
+                <p class="text-sm text-slate-600 mb-4">int, double, char, char[], opérateurs arithmétiques et logiques</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">C pur</span>
+                </div>
+            </a>
+
+            <a href="atelier-02-structures-controle/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">02</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Structures de contrôle</h3>
+                <p class="text-sm text-slate-600 mb-4">if/else, switch, boucles for/while/do-while</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">C pur</span>
+                </div>
+            </a>
+
+            <a href="atelier-03-tableaux/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">03</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Tableaux</h3>
+                <p class="text-sm text-slate-600 mb-4">Déclaration, parcours, recherche de max/moyenne</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">C pur</span>
+                </div>
+            </a>
+
+            <a href="atelier-04-methodes/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">04</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Fonctions</h3>
+                <p class="text-sm text-slate-600 mb-4">Déclaration, paramètres, retour, surcharge (simulée)</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">C pur</span>
+                </div>
+            </a>
+
+            <a href="atelier-05-chaines-caracteres/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">05</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Chaînes de caractères</h3>
+                <p class="text-sm text-slate-600 mb-4">char[], string.h (strcpy, strcat, strcmp, strlen)</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">C pur</span>
+                </div>
+            </a>
+
+            <a href="atelier-06-pointeurs/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">06</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Pointeurs</h3>
+                <p class="text-sm text-slate-600 mb-4">Adresse mémoire, déréférencement, pointeurs et tableaux</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">C pur</span>
+                </div>
+            </a>
+
+            <a href="atelier-07-structures/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">07</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Structures et typedef</h3>
+                <p class="text-sm text-slate-600 mb-4">struct, typedef, composition de données</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">C pur</span>
+                </div>
+            </a>
+
+            <a href="atelier-08-fichiers/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">08</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Fichiers (lecture/écriture)</h3>
+                <p class="text-sm text-slate-600 mb-4">fopen, fprintf, fscanf, fclose, persistance</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">C pur</span>
+                </div>
+            </a>
+
+            <a href="atelier-09-memoire-dynamique/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">09</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Mémoire dynamique</h3>
+                <p class="text-sm text-slate-600 mb-4">malloc, free, realloc, calloc</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">C pur</span>
+                </div>
+            </a>
+
+            <a href="atelier-10-projet-final-bibliotheque/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <span class="text-blue-700 font-bold text-lg">10</span>
+                    </div>
+                    <span class="text-sm font-medium text-blue-700">C</span>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Projet final : Bibliothèque</h3>
+                <p class="text-sm text-slate-600 mb-4">Application complète : utilisateurs, livres, emprunts, menu console, persistance fichier</p>
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded">Projet final</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="mt-12 bg-blue-50 rounded-xl shadow-sm border border-blue-200 p-8">
+            <div class="flex items-center gap-4 mb-4">
+                <div class="bg-blue-600 p-3 rounded-lg">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <span class="text-sm font-medium text-blue-700">Projet final</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">🏛️ Projet final — Bibliothèque numérique (C pur)</h3>
+            <p class="text-sm text-slate-600 mb-4">Une application complète de gestion de bibliothèque en C pur : utilisateurs, livres, catégories, emprunts, menu console, persistance fichier.</p>
+            <a href="bibliotheque-simple/README.md" class="mt-4 inline-block bg-blue-600 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-blue-700 transition">Voir le projet final</a>
+        </div>
+    </main>
+
+</body>
+</html>
